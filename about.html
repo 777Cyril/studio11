@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — Studio Eleven Marketing</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=DM+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- HEADER / NAV -->
+  <header class="site-header">
+    <a href="index.html" class="header-logo">
+      <span class="logo-text">STUDIO <span class="logo-divider">|</span> ELEVEN</span>
+    </a>
+    <nav class="header-nav">
+      <a href="index.html" class="nav-link">HOME</a>
+      <a href="about.html" class="nav-link active">WHO WE ARE</a>
+      <a href="index.html#what-we-do" class="nav-link">WHAT WE DO</a>
+      <a href="index.html#contact" class="nav-link">CONTACT US</a>
+    </nav>
+    <button class="mobile-menu-toggle" aria-label="Toggle menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <main>
+
+    <!-- SECTION 1: HERO INTRO — text left, image right -->
+    <section class="about-block about-hero-block">
+      <div class="about-row">
+        <div class="about-text fade-in">
+          <h1 class="about-title">STUDIO ELEVEN</h1>
+          <h2 class="about-subtitle"><em>Marketing</em></h2>
+          <p class="about-body">
+            is a creative marketing studio that helps solo founders and personal brands turn their content into community and revenue through strategy, storytelling, and design.
+          </p>
+          <p class="about-accent-line">
+            More of a <em>sharpening.</em> An <em>elevation.</em> A <em>boldness.</em> A storytelling-to-sales machine.
+          </p>
+        </div>
+        <div class="about-image fade-in">
+          <div class="placeholder-image" data-label="About Photo 1"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: PHILOSOPHY — image left, text right -->
+    <section class="about-block about-philosophy-block">
+      <div class="about-row">
+        <div class="about-image fade-in">
+          <div class="placeholder-image" data-label="About Photo 2"></div>
+        </div>
+        <div class="about-text about-text-center fade-in">
+          <p class="about-philosophy">
+            We help brands turn attention into attachment, and attachment into action.
+          </p>
+          <p class="about-body">
+            Studio Eleven takes pride in a client-first approach that prioritizes where brands <em>want to go</em>, and crafts uniquely tailored strategies to get you there, maintaining integrity for your brand's core identity.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: WHAT WE DO — text left, image right -->
+    <section class="about-block about-services-block">
+      <div class="about-row">
+        <div class="about-text fade-in">
+          <p class="about-body">
+            Studio Eleven helps lifestyle brands who are posting consistently but not seeing real results build a clear content system that attracts the right audience and turns their content into real inquiries and sales.
+          </p>
+          <p class="about-body">
+            Through a <em>30-day strategy sprint</em>, we clarify your audience, messaging, and content direction so you're no longer guessing what to post — you're posting with purpose.
+          </p>
+          <div class="about-services-list">
+            <h3 class="services-label">What we offer</h3>
+            <ul>
+              <li>Strategy</li>
+              <li>Content Systems</li>
+              <li>Event Coverage</li>
+              <li>Brand Storytelling</li>
+            </ul>
+          </div>
+        </div>
+        <div class="about-image fade-in">
+          <div class="placeholder-image" data-label="About Photo 3"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: CONTACT FORM -->
+    <section class="about-block about-contact-block">
+      <div class="about-contact-grid">
+        <div class="about-contact-heading fade-in">
+          <p class="contact-prompt">Ready to share your story?</p>
+          <h2 class="contact-big-text">Let's<br><em>Connect</em></h2>
+        </div>
+        <form class="contact-form fade-in" action="#" method="POST">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="first-name">First Name <span>(required)</span></label>
+              <input type="text" id="first-name" name="first-name" required>
+            </div>
+            <div class="form-group">
+              <label for="last-name">Last Name <span>(required)</span></label>
+              <input type="text" id="last-name" name="last-name" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email">Email <span>(required)</span></label>
+            <input type="email" id="email" name="email" required>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject <span>(required)</span></label>
+            <input type="text" id="subject" name="subject" required>
+          </div>
+          <div class="form-group">
+            <label for="message">Message <span>(required)</span></label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">SUBMIT</button>
+        </form>
+        <div class="about-contact-image fade-in">
+          <div class="placeholder-image" data-label="Contact Photo"></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span class="footer-logo">STUDIO <span class="logo-divider">|</span> ELEVEN</span>
+      <div class="footer-socials">
+        <a href="#" class="social-link" aria-label="Instagram">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+            <circle cx="12" cy="12" r="5"/>
+            <circle cx="17.5" cy="6.5" r="1.5"/>
+          </svg>
+        </a>
+        <a href="#" class="social-link" aria-label="TikTok">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 00-.79-.05A6.34 6.34 0 003.15 15.2a6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.34-6.34V8.75a8.18 8.18 0 004.76 1.52V6.84a4.84 4.84 0 01-1-.15z"/>
+          </svg>
+        </a>
+        <a href="#" class="social-link" aria-label="LinkedIn">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-4 0v7h-4v-7a6 6 0 016-6z"/>
+            <rect x="2" y="9" width="4" height="12"/>
+            <circle cx="4" cy="4" r="2"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
